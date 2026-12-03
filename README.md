@@ -46,8 +46,8 @@ On the Palmer Penguins demo, the default tree scored **94.4%** and the past-majo
 ## Installation
 
 ```bash
-git clone https://github.com/Khushx11/numcompute-penguins-streaming.git
-cd numcompute-penguins-streaming
+git clone https://github.com/Khushx11/NumComputePenguinsStreaming.git
+cd NumComputePenguinsStreaming
 pip install -e ".[dev]"
 ```
 
@@ -59,9 +59,9 @@ Python 3.10+, NumPy, and matplotlib. That is all.
 
 Run the stream, jump to the synthetic rule change, and inspect batch accuracy and retained data.
 
-[Watch the 18-second captioned walkthrough](https://raw.githubusercontent.com/Khushx11/numcompute-penguins-streaming/main/docs/demo/walkthrough.mp4)
+[Watch the 18-second captioned walkthrough](https://raw.githubusercontent.com/Khushx11/NumComputePenguinsStreaming/main/docs/demo/walkthrough.mp4)
 
-[![NumCompute stream replay with the first synthetic drift batch selected](docs/demo/preview.png)](https://raw.githubusercontent.com/Khushx11/numcompute-penguins-streaming/main/docs/demo/walkthrough.mp4)
+[![NumCompute stream replay with the first synthetic drift batch selected](docs/demo/preview.png)](https://raw.githubusercontent.com/Khushx11/NumComputePenguinsStreaming/main/docs/demo/walkthrough.mp4)
 
 After installing the package, run `python portfolio_demo.py` and open http://127.0.0.1:8004. Select a tree or random forest and a batch size. The dashboard compares test-then-train accuracy with a majority baseline derived from earlier labels and shows feature-buffer growth. Select a batch in the stream strip to connect its score and buffer growth to the accuracy chart. In **Synthetic concept drift**, select **Jump to rule change** to inspect the first batch after the label rule reverses. The dashboard credits the original COMP 5004 team and describes the separate streaming extension.
 
