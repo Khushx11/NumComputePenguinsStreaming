@@ -1,6 +1,6 @@
 # NumCompute
 
-**Project timeline:** **2026** portfolio extension of the COMP 5004 NumCompute group project at Adelaide University. The extension adds streaming evaluation and a Palmer Penguins dashboard.
+**Project timeline:** **2026** portfolio extension of the COMP 5004 NumCompute group project at Adelaide University (Australia). The extension adds streaming evaluation and a Palmer Penguins dashboard.
 
 Streaming-oriented, tree-based machine learning implemented with NumPy.
 
@@ -232,7 +232,7 @@ NumCompute-Stream/
 
 ## Project provenance and contributions
 
-The base `numcompute/` package comes from the [original NumCompute group project](https://github.com/jaineel11/NumCompute), completed for Programming for Artificial Intelligence (COMP 5004) at Adelaide University. The original README credits these contributions:
+The base `numcompute/` package comes from the [original NumCompute group project](https://github.com/jaineel11/NumCompute), completed for Programming for Artificial Intelligence (COMP 5004) at Adelaide University (Australia). The original README credits these contributions:
 
 - **[Khush Bhavin Maru](https://github.com/Khushx11)** implemented `sort_search.py` and `rank.py`, covering sorting, top-k, quickselect, binary search and ranking with ties.
 - **Jaineel Patel** (@jaineel11) contributed `utils.py` and `io.py`.

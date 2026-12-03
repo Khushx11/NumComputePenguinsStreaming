@@ -2,7 +2,7 @@
 
 **Student:** Khush Bhavin Maru
 **Course:** Programming for Artificial Intelligence (COMP 5004)
-**University:** Adelaide University
+**University:** Adelaide University (Australia)
 
 
 ## Design Decisions
