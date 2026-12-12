@@ -1,7 +1,7 @@
 # NumCompute
 
 <!-- hosted-project-site -->
-[Open the hosted app](https://khushx11-penguins-streaming.vercel.app/) · Original experiment interface · recorded runs
+[Open the hosted app](https://khushx11-penguins-streaming.vercel.app/) · Live streaming experiments
 <!-- /hosted-project-site -->
 
 **Project timeline:** **2026** portfolio extension of the COMP 5004 NumCompute group project at Adelaide University (Australia). The extension adds streaming evaluation and a Palmer Penguins dashboard.
